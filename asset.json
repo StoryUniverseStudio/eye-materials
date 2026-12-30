@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.5.1/asset.schema.json",
+  "schema": 1,
+  "name": "eye-materials",
+  "title": "Eye materials",
+  "description": "The white, iris, cornea and tears of a human eye, for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/eye-materials",
+  "tags": ["character", "cornea", "eye", "human", "iris", "tear"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Cornea", "kind": "material", "file": "Eye materials.blend"},
+      {"name": "Eye white", "kind": "material", "file": "Eye materials.blend", "attributes": ["Veins"]},
+      {"name": "Iris", "kind": "material", "file": "Eye materials.blend", "attributes": ["Eye green", "Eye tone"]},
+      {"name": "Pupil", "kind": "material", "file": "Eye materials.blend"},
+      {"name": "Tear film", "kind": "material", "file": "Eye materials.blend"}
+    ]
+  }
+}
